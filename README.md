@@ -1,6 +1,6 @@
 # Portfólio Pessoal — React + Vite
 
-Aplicação web de portfólio pessoal desenvolvida com **React** e **Vite**, organizada em páginas e componentes reutilizáveis para apresentar informações iniciais, projetos e contacto.
+Aplicação web de portfólio pessoal desenvolvida com **React** e **Vite**, organizada em páginas e componentes reutilizáveis para apresentar informações iniciais, projetos e contato.
 
 ## Estrutura do Projeto
 
